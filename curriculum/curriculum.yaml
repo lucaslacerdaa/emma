@@ -1,0 +1,276 @@
+# Currículo de 32 semanas (8 meses), do A1 ao B2.
+# Edite à vontade: o orquestrador injeta a semana atual no prompt da Emma.
+# Campos: nivel, tema, objetivos, gramatica, vocabulario, pronuncia, roleplay.
+
+semanas:
+  # ---------------- MÊS 1 — A1 ----------------
+  1:
+    nivel: 'A1'
+    tema: 'Sons do inglês e apresentações'
+    objetivos: 'Apresentar-se (nome, idade, cidade, profissão); soletrar o nome; cumprimentos formais e informais.'
+    gramatica: 'Verbo to be no afirmativo (I am, you are, he/she is); pronomes pessoais.'
+    vocabulario: [hello, hi, good morning, name, nice to meet you, from, city, job, student, teacher, friend, how are you, fine, thanks, goodbye]
+    pronuncia: 'Alfabeto em inglês; vogais A/E/I (letras que brasileiros confundem); "h" aspirado em hello.'
+    roleplay: 'Conhecer alguém numa festa.'
+  2:
+    nivel: 'A1'
+    tema: 'Família e pessoas'
+    objetivos: 'Falar da família; descrever pessoas com adjetivos simples; fazer e responder perguntas com to be.'
+    gramatica: 'To be negativo e interrogativo; possessivos (my, your, his, her, our, their).'
+    vocabulario: [mother, father, brother, sister, son, daughter, wife, husband, tall, short, young, old, married, single, kids]
+    pronuncia: '"th" em mother, father, brother; "r" final em brother/sister.'
+    roleplay: 'Mostrar fotos da família para um colega.'
+  3:
+    nivel: 'A1'
+    tema: 'Rotina diária e horas'
+    objetivos: 'Descrever a rotina; dizer as horas; falar sobre dias da semana.'
+    gramatica: 'Presente simples afirmativo (I work, she works); preposições de tempo at/on/in.'
+    vocabulario: [wake up, get up, have breakfast, go to work, have lunch, get home, go to bed, every day, usually, always, never, Monday, weekend, o'clock, half past]
+    pronuncia: 'Terceira pessoa -s/-es (works, watches); "s" no início sem "e" (school, study).'
+    roleplay: 'Combinar um horário com um amigo.'
+  4:
+    nivel: 'A1'
+    tema: 'Casa, comida e gostos'
+    objetivos: 'Dizer o que gosta e não gosta; descrever a casa; pedir comida simples. Meta acumulada ~500 palavras.'
+    gramatica: 'Presente simples negativo e perguntas (do/does, don''t/doesn''t); there is / there are.'
+    vocabulario: [kitchen, bedroom, bathroom, living room, like, love, hate, coffee, water, bread, chicken, rice, vegetables, fruit, hungry]
+    pronuncia: 'Pares mínimos ship/sheep, live/leave; vogal curta x longa.'
+    roleplay: 'Visitar a casa de um amigo e conversar sobre comida.'
+
+  # ---------------- MÊS 2 — A2 ----------------
+  5:
+    nivel: 'A2'
+    tema: 'Compras e dinheiro'
+    objetivos: 'Perguntar preços; comprar roupas; falar de quantidades.'
+    gramatica: 'Countable/uncountable; how much / how many; some / any; this/that/these/those.'
+    vocabulario: [price, cheap, expensive, size, try on, fitting room, cash, credit card, receipt, discount, how much is it, too big, too small, change, sale]
+    pronuncia: 'Números (thirteen x thirty); acento de palavras.'
+    roleplay: 'Comprar uma jaqueta numa loja.'
+  6:
+    nivel: 'A2'
+    tema: 'O passado — fim de semana e lembranças'
+    objetivos: 'Contar o que fez no fim de semana; perguntar sobre o passado de alguém.'
+    gramatica: 'Past simple de to be (was/were) e verbos regulares (-ed); expressões yesterday, last, ago.'
+    vocabulario: [yesterday, last night, last week, ago, visited, watched, played, cooked, stayed, traveled, weekend, fun, boring, tired, relaxed]
+    pronuncia: 'As três pronúncias do -ed (/t/ worked, /d/ played, /ɪd/ wanted).'
+    roleplay: 'Segunda-feira no trabalho contando o fim de semana.'
+  7:
+    nivel: 'A2'
+    tema: 'Viagens e direções'
+    objetivos: 'Pedir e dar direções; falar sobre transporte; contar uma viagem.'
+    gramatica: 'Past simple de verbos irregulares (went, saw, took, ate, had); perguntas com did.'
+    vocabulario: [turn left, turn right, go straight, next to, across from, near, far, bus stop, train station, ticket, airport, hotel, map, street, corner]
+    pronuncia: 'Entonação de perguntas (Wh- desce, yes/no sobe).'
+    roleplay: 'Turista perdido pedindo direção na rua.'
+  8:
+    nivel: 'A2'
+    tema: 'Restaurante e pedidos'
+    objetivos: 'Fazer reserva; pedir comida e bebida; reclamar com educação; pedir a conta.'
+    gramatica: 'Would like / can / could para pedidos educados; revisão do mês.'
+    vocabulario: [reservation, table for two, menu, starter, main course, dessert, I'd like, could I have, the bill please, tip, waiter, medium rare, still water, sparkling, delicious]
+    pronuncia: 'Formas reduzidas (I''d like, could you /kʊdʒu/).'
+    roleplay: 'Jantar num restaurante e resolver um pedido errado.'
+
+  # ---------------- MÊS 3 — A2+ ----------------
+  9:
+    nivel: 'A2+'
+    tema: 'Planos e futuro'
+    objetivos: 'Falar de planos e intenções; fazer previsões simples.'
+    gramatica: 'Going to (planos) x will (decisões na hora, previsões); presente contínuo para futuro marcado.'
+    vocabulario: [plan, next week, tomorrow, soon, someday, decide, hope, probably, definitely, maybe, vacation, appointment, schedule, free time, busy]
+    pronuncia: 'Gonna / wanna na fala natural; "will" contraído (''ll).'
+    roleplay: 'Planejar as férias com um amigo.'
+  10:
+    nivel: 'A2+'
+    tema: 'Comparações'
+    objetivos: 'Comparar cidades, produtos e pessoas; dar preferências.'
+    gramatica: 'Comparativos (-er, more) e superlativos (-est, the most); as...as; irregular good/better/best.'
+    vocabulario: [bigger, smaller, cheaper, more expensive, better, worse, the best, the worst, crowded, quiet, safe, dangerous, modern, prefer, rather]
+    pronuncia: 'Schwa /ə/ em "than" e "the"; ritmo de frases.'
+    roleplay: 'Escolher entre dois apartamentos para alugar.'
+  11:
+    nivel: 'A2+'
+    tema: 'Trabalho e estudos'
+    objetivos: 'Descrever o trabalho e responsabilidades; falar sobre habilidades.'
+    gramatica: 'Can/can''t para habilidade; adverbs of frequency; presente contínuo x presente simples.'
+    vocabulario: [colleague, boss, meeting, deadline, project, client, responsible for, in charge of, skill, experience, full-time, part-time, salary, office, remote]
+    pronuncia: 'Can /kən/ x can''t /kænt/.'
+    roleplay: 'Explicar o seu trabalho para alguém novo.'
+  12:
+    nivel: 'A2+'
+    tema: 'Phrasal verbs do dia a dia e conversas curtas'
+    objetivos: 'Usar 20 phrasal verbs comuns; manter conversa curta de 5 minutos.'
+    gramatica: 'Phrasal verbs separáveis x inseparáveis; revisão do mês.'
+    vocabulario: [pick up, turn on, turn off, look for, give up, find out, come back, get along, put on, take off, run out of, set up, check in, check out, hang out]
+    pronuncia: 'Linking (pick it up, turn it off).'
+    roleplay: 'Check-in num hotel com problemas no quarto.'
+
+  # ---------------- MÊS 4 — B1 ----------------
+  13:
+    nivel: 'B1'
+    tema: 'Experiências de vida'
+    objetivos: 'Falar de experiências sem tempo definido; perguntar "have you ever".'
+    gramatica: 'Present perfect com ever/never; present perfect x past simple.'
+    vocabulario: [ever, never, already, yet, just, been to, tried, experience, once, twice, several times, abroad, adventure, amazing, unforgettable]
+    pronuncia: 'Particípios irregulares (seen, been, eaten, written).'
+    roleplay: 'Entrevista de "me conte sobre você" com experiências.'
+  14:
+    nivel: 'B1'
+    tema: 'Mudanças e duração'
+    objetivos: 'Falar de coisas que começaram no passado e continuam; mudanças recentes.'
+    gramatica: 'Present perfect com for/since; how long; present perfect continuous (introdução).'
+    vocabulario: [since, for, lately, recently, so far, moved, changed, improved, gotten used to, habit, still, anymore, used to, grow up, career]
+    pronuncia: 'Contrações I''ve, she''s, we''ve.'
+    roleplay: 'Reencontro com um amigo que você não vê há anos.'
+  15:
+    nivel: 'B1'
+    tema: 'Condições e consequências'
+    objetivos: 'Falar de verdades gerais e situações prováveis; dar conselhos.'
+    gramatica: 'Zero conditional e first conditional; unless; should para conselhos.'
+    vocabulario: [if, unless, as soon as, when, otherwise, advice, should, recommend, consequence, problem, solution, likely, in case, depend on, it depends]
+    pronuncia: 'Entonação de frases com duas partes (if-clause sobe, resultado desce).'
+    roleplay: 'Dar conselhos a um amigo que vai mudar de país.'
+  16:
+    nivel: 'B1'
+    tema: 'Contar histórias'
+    objetivos: 'Narrar uma história com começo, meio e fim; usar conectores de sequência.'
+    gramatica: 'Past continuous x past simple (while/when); conectores (first, then, after that, finally, suddenly).'
+    vocabulario: [once, suddenly, meanwhile, while, eventually, in the end, it turned out, luckily, unfortunately, scared, surprised, embarrassed, happened, noticed, realized]
+    pronuncia: 'Pausas e ênfase para contar histórias.'
+    roleplay: 'Contar a história mais engraçada da sua viagem.'
+
+  # ---------------- MÊS 5 — B1+ ----------------
+  17:
+    nivel: 'B1+'
+    tema: 'Obrigações, permissão e possibilidade'
+    objetivos: 'Expressar obrigação, proibição, possibilidade e dedução.'
+    gramatica: 'Modais must, have to, don''t have to, mustn''t, might, may, could, must (dedução).'
+    vocabulario: [allowed, forbidden, required, optional, rule, law, permission, might, probably, certainly, must be, can't be, deadline, policy, mandatory]
+    pronuncia: 'Must /mʌs/ reduzido; didn''t have to.'
+    roleplay: 'Explicar regras do seu trabalho/condomínio para alguém novo.'
+  18:
+    nivel: 'B1+'
+    tema: 'Processos e notícias'
+    objetivos: 'Descrever processos e notícias sem focar em quem fez.'
+    gramatica: 'Voz passiva (presente e passado); by + agente.'
+    vocabulario: [is made, was built, was founded, is used, was invented, process, produced, delivered, according to, report, headline, published, caused, affected, announced]
+    pronuncia: 'Acento em palavras longas (photography x photographic).'
+    roleplay: 'Explicar como algo é feito no Brasil (café, açaí, carnaval).'
+  19:
+    nivel: 'B1+'
+    tema: 'Opiniões e argumentos'
+    objetivos: 'Dar e justificar opinião; concordar e discordar com educação.'
+    gramatica: 'Conectores de contraste e adição (however, although, besides, on the other hand); gerúndio x infinitivo.'
+    vocabulario: [in my opinion, I believe, I agree, I disagree, that's a good point, however, although, on the other hand, besides, actually, to be honest, it seems to me, pros and cons, convince, point of view]
+    pronuncia: 'Entonação de discordância educada.'
+    roleplay: 'Discutir trabalho remoto x presencial.'
+  20:
+    nivel: 'B1+'
+    tema: 'Compreensão de áudio real'
+    objetivos: 'Entender fala nativa em ritmo natural; resumir o que ouviu.'
+    gramatica: 'Revisão do mês; question tags (isn''t it?, don''t you?).'
+    vocabulario: [kind of, sort of, you know, I mean, basically, anyway, by the way, gonna, wanna, gotta, stuff, guy, awesome, no way, fair enough]
+    pronuncia: 'Reduções e connected speech (whatcha, didja, lemme).'
+    roleplay: 'Conversa de bar com um nativo falando rápido.'
+
+  # ---------------- MÊS 6 — B1+/B2 ----------------
+  21:
+    nivel: 'B1+'
+    tema: 'Situações hipotéticas'
+    objetivos: 'Falar de situações imaginárias no presente; desejos.'
+    gramatica: 'Second conditional; I wish + past; would.'
+    vocabulario: [if I were you, I would, imagine, suppose, wish, dream, lottery, afford, ideal, perfect world, what would you do, regret, prefer, choice, chance]
+    pronuncia: 'Would /wʊd/ e contrações I''d, you''d.'
+    roleplay: '"O que você faria se ganhasse na loteria?"'
+  22:
+    nivel: 'B1+/B2'
+    tema: 'Arrependimentos e passado alternativo'
+    objetivos: 'Falar de como o passado poderia ter sido diferente.'
+    gramatica: 'Third conditional; should have / could have / would have.'
+    vocabulario: [should have, could have, would have, if I had known, regret, mistake, missed, lesson learned, looking back, in hindsight, decision, opportunity, luckily, blame, fault]
+    pronuncia: 'Reduções would''ve /wʊdəv/, should''ve.'
+    roleplay: 'Analisar uma decisão difícil que você tomou.'
+  23:
+    nivel: 'B1+/B2'
+    tema: 'Reportar o que os outros disseram'
+    objetivos: 'Contar conversas e recados; reportar perguntas e pedidos.'
+    gramatica: 'Reported speech (said, told, asked); mudança de tempos verbais.'
+    vocabulario: [said, told, asked, explained, mentioned, complained, promised, suggested, warned, admitted, denied, claimed, according to, apparently, rumor]
+    pronuncia: 'Said /sɛd/; ritmo de frases longas.'
+    roleplay: 'Contar ao chefe o que um cliente disse por telefone.'
+  24:
+    nivel: 'B1+/B2'
+    tema: 'Debates simples'
+    objetivos: 'Participar de um debate de 5 minutos defendendo um ponto de vista.'
+    gramatica: 'Revisão das condicionais; frases relativas (who, which, that, where).'
+    vocabulario: [argue, evidence, issue, benefit, drawback, impact, society, technology, environment, in favor of, against, compromise, solution, fair, unfair]
+    pronuncia: 'Ênfase em palavras-chave para persuadir.'
+    roleplay: 'Debate: redes sociais fazem mais bem ou mal?'
+
+  # ---------------- MÊS 7 — B2 ----------------
+  25:
+    nivel: 'B2'
+    tema: 'Fluência em temas livres — trabalho e carreira'
+    objetivos: 'Falar 2–3 minutos sem parar sobre carreira e objetivos.'
+    gramatica: 'Future continuous e future perfect; expressões de tempo.'
+    vocabulario: [career path, promotion, burnout, work-life balance, achieve, goal, skill set, strength, weakness, challenge, growth, network, leadership, responsibility, motivated]
+    pronuncia: 'Fluência: menos pausas com "um", usar fillers naturais (well, let me think).'
+    roleplay: 'Conversa de mentoria sobre carreira.'
+  26:
+    nivel: 'B2'
+    tema: 'Listening de nativos — mídia e cultura'
+    objetivos: 'Entender podcasts/séries; discutir filmes e livros.'
+    gramatica: 'Relative clauses non-defining; participle clauses.'
+    vocabulario: [plot, character, ending, spoiler, binge-watch, series, review, recommend, boring, gripping, overrated, underrated, director, scene, soundtrack]
+    pronuncia: 'Sotaques diferentes (americano, britânico) — reconhecer.'
+    roleplay: 'Recomendar uma série e defender por que vale a pena.'
+  27:
+    nivel: 'B2'
+    tema: 'Vocabulário abstrato — sociedade e ideias'
+    objetivos: 'Discutir temas abstratos (educação, saúde, tecnologia).'
+    gramatica: 'Inversão básica e ênfase (What I mean is..., It''s ... that...); nominalização.'
+    vocabulario: [awareness, inequality, access, freedom, responsibility, trend, approach, concern, value, belief, challenge, outcome, significant, long-term, sustainable]
+    pronuncia: 'Palavras longas e acento secundário.'
+    roleplay: 'Discutir o futuro da educação com IA.'
+  28:
+    nivel: 'B2'
+    tema: 'Expressões idiomáticas e collocations'
+    objetivos: 'Usar 20 idioms e collocations comuns com naturalidade.'
+    gramatica: 'Revisão geral de tempos verbais; wish/if only.'
+    vocabulario: [break the ice, piece of cake, hit the road, under the weather, on the same page, get the hang of, make a decision, take a break, pay attention, keep in mind, out of the blue, a big deal, call it a day, figure out, make sense]
+    pronuncia: 'Entonação expressiva e ironia.'
+    roleplay: 'Conversa casual com colegas no happy hour.'
+
+  # ---------------- MÊS 8 — B2 ----------------
+  29:
+    nivel: 'B2'
+    tema: 'Simulação — entrevista de emprego'
+    objetivos: 'Responder perguntas clássicas de entrevista com estrutura (STAR).'
+    gramatica: 'Revisão: present perfect, past simple, condicionais em contexto profissional.'
+    vocabulario: [tell me about yourself, strengths, weaknesses, achievement, handled, team player, conflict, deadline, results, why should we hire you, expectations, notice period, background, I'm passionate about, looking forward]
+    pronuncia: 'Clareza e ritmo em respostas longas.'
+    roleplay: 'Entrevista completa para uma vaga na sua área.'
+  30:
+    nivel: 'B2'
+    tema: 'Simulação — reunião de trabalho'
+    objetivos: 'Conduzir e participar de reunião; interromper com educação; resumir decisões.'
+    gramatica: 'Linguagem diplomática (Would it be possible..., I was wondering if...).'
+    vocabulario: [agenda, action item, follow up, touch base, circle back, wrap up, on track, behind schedule, stakeholder, update, proposal, budget, to sum up, sorry to interrupt, could you clarify]
+    pronuncia: 'Entonação de perguntas indiretas.'
+    roleplay: 'Reunião semanal de projeto com problema de prazo.'
+  31:
+    nivel: 'B2'
+    tema: 'Simulação — viagem completa'
+    objetivos: 'Resolver todas as situações de uma viagem ao exterior.'
+    gramatica: 'Revisão geral; pedidos e reclamações formais.'
+    vocabulario: [boarding pass, layover, customs, baggage claim, delayed, canceled, refund, upgrade, emergency, pharmacy, prescription, insurance, lost, embassy, complaint]
+    pronuncia: 'Revisão dos sons difíceis (th, r, h, -ed, vogais).'
+    roleplay: 'Voo cancelado, bagagem perdida e check-in no hotel.'
+  32:
+    nivel: 'B2'
+    tema: 'Revisão geral e teste final'
+    objetivos: 'Revisar os 8 meses; teste final de nível com nota por habilidade.'
+    gramatica: 'Revisão de tudo; foco nos erros recorrentes do aluno.'
+    vocabulario: []
+    pronuncia: 'Avaliação final de pronúncia.'
+    roleplay: 'Conversa livre de 15 minutos sobre a sua jornada aprendendo inglês.'
